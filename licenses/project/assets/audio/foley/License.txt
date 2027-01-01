@@ -1,0 +1,22 @@
+All recordings and sounds below: Creative Commons Zero (CC0 1.0 Universal).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Various Paper Sound Effects - Luckius
+https://opengameart.org/content/various-paper-sound-effects
+paper_*.wav (original WAV files, filenames normalized to lowercase and underscores)
+
+Mechanical Sounds - BMacZero
+https://opengameart.org/content/mechanical-sounds
+lightclunk1.wav, lightclunk2.wav, mechanical1.wav, mechanical2.wav, rattle1.wav, squeakyclick1.wav, typewriter.wav
+
+50 RPG sound effects - Kenney
+https://opengameart.org/content/50-rpg-sound-effects
+beltHandle1.ogg, beltHandle2.ogg, cloth1.ogg, cloth2.ogg, clothBelt.ogg, clothBelt2.ogg, handleSmallLeather.ogg, bookClose.ogg
+
+RPG Sound Pack - artisticdude
+https://opengameart.org/content/rpg-sound-pack
+bottle.wav, wood-small.wav
+
+Fantasy Accessory SFX Library - vehicle
+https://opengameart.org/content/fantasy-accessory-sfx-library
+bottle-*.wav, vial-glass-round-cork-twist-01.wav, keyhole-lockbox-*.wav, dice-many-shake-01.wav, metal-pot-drop-nuts-01.wav
